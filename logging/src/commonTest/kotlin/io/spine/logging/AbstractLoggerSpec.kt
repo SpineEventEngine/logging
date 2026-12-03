@@ -73,7 +73,8 @@ internal class AbstractLoggerSpec {
          *
          * The [DOT_MATCHES_ALL] option makes `.*` match line terminators as well.
          *
-         * @see <a href="https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html">SimpleDateFormat</a>
+         * @see <a href="https://cr.openjdk.org/~iris/se/17/latestSpec/api/java.base/java/text/SimpleDateFormat.html">
+         *     SimpleDateFormat</a>
          */
         private val TIMESTAMP_PREFIX =
             "\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}\\.\\d{3}[-+]\\d{4}: .*"
