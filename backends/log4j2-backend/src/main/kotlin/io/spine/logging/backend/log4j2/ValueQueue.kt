@@ -1,4 +1,5 @@
 /*
+ * Copyright 2021, The Flogger Authors.
  * Copyright 2026 CodeMatters, Lda.
  *
  * Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file
